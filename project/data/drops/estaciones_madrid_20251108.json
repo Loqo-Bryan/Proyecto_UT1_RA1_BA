@@ -1,0 +1,104 @@
+[
+  {
+    "id": "E001",
+    "barrio": "Carabanchel",
+    "estado": "OPERATIVA",
+    "slots_libres": 25
+  },
+  {
+    "id": "E002",
+    "barrio": "Chamartín",
+    "estado": "OPERATIVA",
+    "slots_libres": 7
+  },
+  {
+    "id": "E003",
+    "barrio": "Tetuán",
+    "estado": "OPERATIVA",
+    "slots_libres": 16
+  },
+  {
+    "id": "E004",
+    "barrio": "Chamartín",
+    "estado": "OPERATIVA",
+    "slots_libres": 16
+  },
+  {
+    "id": "E005",
+    "barrio": "Carabanchel",
+    "estado": "OPERATIVA",
+    "slots_libres": 4
+  },
+  {
+    "id": "E006",
+    "barrio": "Salamanca",
+    "estado": "OPERATIVA",
+    "slots_libres": 14
+  },
+  {
+    "id": "E007",
+    "barrio": "Usera",
+    "estado": "MANTENIMIENTO",
+    "slots_libres": 20
+  },
+  {
+    "id": "E008",
+    "barrio": "Arganzuela",
+    "estado": "OPERATIVA",
+    "slots_libres": 19
+  },
+  {
+    "id": "E009",
+    "barrio": "Chamartín",
+    "estado": "OPERATIVA",
+    "slots_libres": 2
+  },
+  {
+    "id": "E010",
+    "barrio": "Carabanchel",
+    "estado": "OPERATIVA",
+    "slots_libres": 4
+  },
+  {
+    "id": "E011",
+    "barrio": "Tetuán",
+    "estado": "OPERATIVA",
+    "slots_libres": 5
+  },
+  {
+    "id": "E012",
+    "barrio": "Usera",
+    "estado": "OPERATIVA",
+    "slots_libres": 12
+  },
+  {
+    "id": "E999",
+    "barrio": "Centro",
+    "estado": "FUERA_SERVICIO",
+    "slots_libres": 10
+  },
+  {
+    "id": "E998",
+    "barrio": "Retiro",
+    "estado": "OPERATIVA",
+    "slots_libres": -3
+  },
+  {
+    "id": "",
+    "barrio": "Tetuán",
+    "estado": "OPERATIVA",
+    "slots_libres": 8
+  },
+  {
+    "id": "E997",
+    "barrio": "",
+    "estado": "OPERATIVA",
+    "slots_libres": 7
+  },
+  {
+    "id": "E996",
+    "barrio": "Salamanca",
+    "estado": null,
+    "slots_libres": 12
+  }
+]

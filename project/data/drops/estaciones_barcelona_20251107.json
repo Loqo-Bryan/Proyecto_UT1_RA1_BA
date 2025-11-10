@@ -1,0 +1,104 @@
+[
+  {
+    "id": "E001",
+    "barrio": "Les Corts",
+    "estado": "OPERATIVA",
+    "slots_libres": 25
+  },
+  {
+    "id": "E002",
+    "barrio": "Les Corts",
+    "estado": "OPERATIVA",
+    "slots_libres": 25
+  },
+  {
+    "id": "E003",
+    "barrio": "Sants-Montjuïc",
+    "estado": "OPERATIVA",
+    "slots_libres": 7
+  },
+  {
+    "id": "E004",
+    "barrio": "Nou Barris",
+    "estado": "OPERATIVA",
+    "slots_libres": 2
+  },
+  {
+    "id": "E005",
+    "barrio": "Eixample",
+    "estado": "OPERATIVA",
+    "slots_libres": 0
+  },
+  {
+    "id": "E006",
+    "barrio": "Sant Andreu",
+    "estado": "OPERATIVA",
+    "slots_libres": 13
+  },
+  {
+    "id": "E007",
+    "barrio": "Horta-Guinardó",
+    "estado": "OPERATIVA",
+    "slots_libres": 8
+  },
+  {
+    "id": "E008",
+    "barrio": "Eixample",
+    "estado": "OPERATIVA",
+    "slots_libres": 17
+  },
+  {
+    "id": "E009",
+    "barrio": "Sants-Montjuïc",
+    "estado": "CERRADA",
+    "slots_libres": 7
+  },
+  {
+    "id": "E010",
+    "barrio": "Sant Martí",
+    "estado": "OPERATIVA",
+    "slots_libres": 0
+  },
+  {
+    "id": "E011",
+    "barrio": "Les Corts",
+    "estado": "OPERATIVA",
+    "slots_libres": 21
+  },
+  {
+    "id": "E012",
+    "barrio": "Eixample",
+    "estado": "OPERATIVA",
+    "slots_libres": 1
+  },
+  {
+    "id": "E999",
+    "barrio": "Centro",
+    "estado": "FUERA_SERVICIO",
+    "slots_libres": 10
+  },
+  {
+    "id": "E998",
+    "barrio": "Retiro",
+    "estado": "OPERATIVA",
+    "slots_libres": -3
+  },
+  {
+    "id": "",
+    "barrio": "Tetuán",
+    "estado": "OPERATIVA",
+    "slots_libres": 8
+  },
+  {
+    "id": "E997",
+    "barrio": "",
+    "estado": "OPERATIVA",
+    "slots_libres": 7
+  },
+  {
+    "id": "E996",
+    "barrio": "Salamanca",
+    "estado": null,
+    "slots_libres": 12
+  }
+]
